@@ -4,7 +4,7 @@
 
 <h1 align="center">Chess Pass</h1>
 
-<p align="center">A chess opening trainer for Android: 52 openings and 15 traps, a plain English reason for every move, spaced review, ranked by what club players at your rating play. Offline, no account, no ads.</p>
+<p align="center">A chess opening trainer for Android: 52 openings and 30 traps, a plain English reason for every move, spaced review, ranked by what club players at your rating play. Offline, no account, no ads.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass"><b>Google Play</b></a> ·
@@ -24,7 +24,7 @@ This repo is the public home for Chess Pass users: the user guide, bug reports a
 5. Share a game as PGN from any chess app to see where it left your line.
 6. Settings, Widgets and tiles adds the home screen widgets and the Review now tile.
 
-Free: any 3 openings with every line, plus 3 traps (Scholar's Mate, Fried Liver, Legal's Mate). Pro, 2.49 EUR once (1.99 in countries with lower prices): all 52 openings, all 15 traps and the eval bar. No subscription, no promise of a rating gain.
+Free: any 3 openings with every line, plus 3 traps (Scholar's Mate, Fried Liver, Legal's Mate). Pro, 2.49 EUR once (1.99 in countries with lower prices): all 52 openings, all 30 traps and the eval bar. No subscription, no promise of a rating gain.
 
 ## The guide
 

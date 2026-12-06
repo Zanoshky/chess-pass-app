@@ -45,7 +45,7 @@ The guide source is plain HTML in [docs](docs).
 2. Otherwise open a [bug report](https://github.com/Zanoshky/chess-pass-app/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/chess-pass-app/issues/new?template=feature_request.yml).
 3. Issues are public: write nothing private.
 
-No GitHub account? Write to zanoski.marko@gmail.com.
+No GitHub account? Write to support@zanoski.com.
 
 ## Where the numbers come from
 

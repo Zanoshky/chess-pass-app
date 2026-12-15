@@ -24,7 +24,7 @@ This repo is the public home for Chess Pass users. It has the user guide, bug re
 5. To see where a game left your line, share the game as PGN from any chess app.
 6. To add the home screen widgets and the Review now tile, open Settings, Widgets and tiles.
 
-Free: 3 openings, with every line. Also 3 traps: Scholar's Mate, Fried Liver and Legal's Mate. Pro costs 2.49 EUR once. In countries with lower prices, Pro costs 1.99 EUR. Pro opens all 52 openings, all 30 traps and the eval bar. There is no subscription. The app does not promise a rating gain.
+Free: 3 openings, with every line. Also 3 traps: Scholar's Mate, Fried Liver and Legal's Mate. Pro costs 2.49 EUR once. In countries with lower prices, Pro costs 1.99 EUR. Pro opens all 52 openings, all 30 traps, the eval bar and the Stockfish 19 engine pack, an optional download. There is no subscription. The app does not promise a rating gain.
 
 ## The guide
 

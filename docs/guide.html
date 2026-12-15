@@ -35,7 +35,7 @@
     <p class="lede">New in 1.9: the Marshall Trap now plays on to the won rook. The Watch keys stay in one row on small phones. The board does not move when the status line changes.</p>
     <p class="lede">New in 1.8: 15 new traps. There are 30 traps in all. Each trap has a safe line to stop it. You can promote a pawn to any piece that you choose. This works in drills and in Watch. In Watch, you can play your own move on your turn. The app shows why your move works or does not work. Every screen has even spacing.</p>
     <p class="lede">A damaged backup file does not close the app. Restore purchase now says when a payment is still pending. New in 1.4: the app does not crash on Android 10, 11 and 12. It also does not crash when you open lessons, the dictionary or a backup. The off line title is smaller. New in 1.3: the text sizes are simpler and easier to read.</p>
-    <nav class="toc" aria-label="On this page"><a href="#bar">The bottom bar</a><a href="#today">Today</a><a href="#openings">Openings</a><a href="#opening">An opening</a><a href="#watch">Watch</a><a href="#practice">Practice</a><a href="#offline">Off the line</a><a href="#playout">Play it out</a><a href="#review">After a review</a><a href="#traps">Traps</a><a href="#learn">Learn</a><a href="#game">A shared game</a><a href="#match">Practice match</a><a href="#pro">Pro</a><a href="#settings">Settings</a><a href="#look">Look</a><a href="#widgets">Widgets and tiles</a><a href="#backup">Backup</a><a href="#privacy">Privacy</a><a href="#about">About</a></nav>
+    <nav class="toc" aria-label="On this page"><a href="#bar">The bottom bar</a><a href="#today">Today</a><a href="#openings">Openings</a><a href="#opening">An opening</a><a href="#watch">Watch</a><a href="#practice">Practice</a><a href="#offline">Off the line</a><a href="#playout">Play it out</a><a href="#review">After a review</a><a href="#traps">Traps</a><a href="#learn">Learn</a><a href="#game">A shared game</a><a href="#match">Practice match</a><a href="#pro">Pro</a><a href="#engine">Engine</a><a href="#settings">Settings</a><a href="#look">Look</a><a href="#widgets">Widgets and tiles</a><a href="#backup">Backup</a><a href="#privacy">Privacy</a><a href="#about">About</a></nav>
 
     <h2 id="bar">The bottom bar</h2>
     <p>The bar has four sections: <strong>Today</strong>, <strong>Openings</strong>, <strong>Traps</strong> and <strong>Learn</strong>. <strong>Settings</strong> is the gear at the top right of every section. A drill, an opening, a trap, a Learn topic, Pro and the Settings pages open full screen. Tap Back to leave them.</p>
@@ -118,8 +118,55 @@
       <li>The <strong>Eval bar</strong>: The engine score shows beside the board. It shows in the drill header, after each move that you watch, and in Check your games.</li>
       <li>One review for everything: each line that you learn joins one mixed daily review.</li>
       <li>10 more boards and 10 more piece sets on the Look page.</li>
+      <li>Stockfish 19, the strongest free chess engine, as an optional download. Read <a href="#engine">Engine</a>.</li>
     </ul>
     <p><strong>Get Pro</strong> starts one payment through Google Play. There is no subscription and no account. Use <strong>Restore purchase</strong> to get Pro back on a new phone. Use the same Google account there. <strong>Not now</strong> closes the sheet. Free users do not see the eval bar. The verdict on the off line sheet stays free.</p>
+
+    <h2 id="engine">Engine</h2>
+    <p>Engine is part of Pro. It adds Stockfish 19, the strongest free chess engine, as an optional download. Free users keep the small engine inside the app. Everything that was free stays free.</p>
+    <p>Open Settings, then <strong>Engine</strong>. The row shows the state of the engine:</p>
+    <ul>
+      <li><strong>Pro: Stockfish 19:</strong> you did not unlock Pro.</li>
+      <li><strong>Stockfish 19, not downloaded:</strong> you have Pro, but the pack is not on the phone.</li>
+      <li><strong>Stockfish 19, on:</strong> the app uses Stockfish 19.</li>
+      <li><strong>Stockfish 19, off:</strong> the pack is on the phone, but the app uses its own engine.</li>
+    </ul>
+    <p>The page opens with a card named <strong>Stockfish 19</strong>. It says: "The strongest free chess engine, on your phone. It judges your off line moves, plays you in Play on and practice matches, and moves the eval bar."</p>
+    <p>The card <strong>Engine pack</strong> manages the download. Before the download, it says: "Not on this phone yet. Download it once from Google Play; after that it works offline." Tap <strong>Download</strong>. Without Pro, the key reads <strong>Unlock Pro to download</strong>. It opens the Pro sheet.</p>
+    <p>The pack is about 79 MB. Google Play sends it. It is an on demand part of the app, like an app update. While it runs, the page shows "Downloading X of Y", a bar and a percent. Tap <strong>Cancel</strong> to stop.</p>
+    <ul>
+      <li>Google Play may wait for Wi-Fi. The page says "Google Play waits for Wi-Fi." Then the key <strong>Use mobile data</strong> shows.</li>
+      <li>For a large download, Google Play may ask for your OK in its own sheet.</li>
+      <li>After the download, the page says "Getting it ready".</li>
+    </ul>
+    <p>When the pack is ready, the page says "Ready. It works offline." Then the app runs a speed check that takes one second. The result reads: "Checked on this phone: depth N, X positions in one second."</p>
+    <p>Two messages show a problem:</p>
+    <dl>
+      <dt>The download stopped</dt><dd>The page says "The download stopped. Check your connection and try again." Tap <strong>Try again</strong>.</dd>
+      <dt>The engine did not start</dt><dd>The page says "The engine did not start on this phone. The app's own engine thinks for now." The app keeps working with its own engine.</dd>
+    </dl>
+    <p>Tap <strong>Remove the engine</strong> to free the space. The app asks first: "Remove Stockfish 19 from this phone? The app's own engine thinks again. You can download it again any time." Google Play removes the files a little later.</p>
+    <p>The section <strong>Which engine</strong> has two tiles:</p>
+    <dl>
+      <dt>Stockfish 19</dt><dd>"The strongest, from the pack."</dd>
+      <dt>Built in</dt><dd>"Light and quick, in every copy." This tile switches back to the small engine of the app. It does not remove the download.</dd>
+    </dl>
+    <p>The section <strong>How deep it thinks</strong> has four tiles. A deeper search looks further ahead.</p>
+    <dl>
+      <dt>Fast</dt><dd>Depth 12, up to 1 second.</dd>
+      <dt>Balanced</dt><dd>Depth 16, up to 2.5 seconds. This is the default.</dd>
+      <dt>Deep</dt><dd>Depth 20, up to 6 seconds.</dd>
+      <dt>Deepest</dt><dd>Depth 24, up to 12 seconds.</dd>
+    </dl>
+    <p>The page notes: "Deeper is stronger but slower, and uses more battery. It sets how Stockfish judges your moves. Matches and Play on still play at your level."</p>
+    <p>When Stockfish 19 is on, it does these jobs:</p>
+    <ul>
+      <li>It judges off line moves that have no number inside the app. Most off line moves already have numbers that we computed ahead of time. Those numbers stay the same.</li>
+      <li>It plays the computer side in Play on, in Play it out and in practice matches. It plays at your level. <strong>Your level</strong> in Settings sets its strength.</li>
+      <li>It gives the eval bar a number where the app has none.</li>
+    </ul>
+    <p>The section <strong>About the engine</strong> says: "Google Play sends the pack. Chess Pass still has no internet access and sends nothing about you." It also says: "Stockfish is free software by the Stockfish developers, under the GNU General Public License version 3. Chess Pass runs it as a separate program."</p>
+    <p>The row <strong>Engine source code</strong> opens <a href="https://github.com/Zanoshky/chess-pass-engine">github.com/Zanoshky/chess-pass-engine</a>. It has the exact build: official Stockfish 19 plus a small patch, and the build script. The pack also holds the licence text (COPYING.txt) and SOURCE.txt.</p>
 
     <h2 id="settings">Settings</h2>
     <p>Tap the gear at the top right to open Settings.</p>
@@ -128,6 +175,7 @@
       <dt>Language</dt><dd>Follow the phone, or pick one of 23 languages for the app. The notes on the moves and the chess words stay in English.</dd>
       <dt>Your level</dt><dd>Set the rating that is closest to yours. It ranks the openings. It also sets how strong the computer plays in Play it out and Play on.</dd>
       <dt>Eval bar</dt><dd>A switch. It shows only if you unlocked Pro. It is on by default. Use it to hide or show the eval bar. It also hides or shows the score in the drill header, the engine sentence in Watch and the bar in Check your games.</dd>
+      <dt>Engine</dt><dd>Pro only. Download and manage Stockfish 19, pick which engine thinks, and pick how deep it thinks. Read <a href="#engine">Engine</a>.</dd>
       <dt>Sound</dt><dd>Play soft sounds for a move, a capture and a check.</dd>
       <dt>Vibration</dt><dd>A light buzz plays on check. A stronger buzz plays on mate. It has its own pattern when you win or lose.</dd>
       <dt>Reminders</dt><dd>Reminders cover due reviews, a daily reminder and Keep my streak. They use the time that you practise. They pause after 3 reminders in a row that you ignore.</dd>
@@ -160,7 +208,7 @@
     <p>Your progress stays on the phone. Chess Pass keeps it out of the Android cloud backup. It also keeps it out of the copy to a new phone. This is on purpose. Open Settings, then Backup. It has <strong>Save progress to a file</strong> and <strong>Restore progress from a file</strong>. Only you decide where the file goes. To move to a new phone, read the <a href="cookbook.html#move">cookbook</a>.</p>
 
     <h2 id="privacy">Privacy</h2>
-    <p>This page shows the promise chips: no ads, no tracking, no analytics, no crash reports, no account, no AI, no internet. Then it shows the permissions. They are: Google Play billing for Pro, vibration, notifications for the reminders that you turn on, and start at boot. Start at boot sets the reminders again. Chess Pass has no internet permission. The last row opens <a href="privacy.html">the privacy policy</a>.</p>
+    <p>This page shows the promise chips: no ads, no tracking, no analytics, no crash reports, no account, no AI, no internet. Then it shows the permissions. They are: Google Play billing for Pro, vibration, notifications for the reminders that you turn on, and start at boot. Start at boot sets the reminders again. Chess Pass has no internet permission. The optional engine pack comes through Google Play, not through the app. The last row opens <a href="privacy.html">the privacy policy</a>.</p>
 
     <h2 id="about">About Chess Pass</h2>
     <p>This page shows the version, a note on your data, and the credits. The credits are:</p>

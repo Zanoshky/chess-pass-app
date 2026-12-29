@@ -47,10 +47,6 @@ The source of the guide is plain HTML in [docs](docs).
 
 If you do not have a GitHub account, write to support@zanoski.com.
 
-## Where the numbers come from
-
-The opening names and codes come from the lichess-org/chess-openings data set. That data set is public domain. The Lichess open database (CC0) gives how often players play each opening. Chess Pass is independent. Lichess does not make, endorse or sponsor it.
-
 ## License
 
 [CC BY 4.0](LICENSE) covers the guide text and images in this repo. The Chess Pass app is proprietary. This license does not cover the app.

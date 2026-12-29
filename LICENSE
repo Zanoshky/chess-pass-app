@@ -12,6 +12,3 @@ Summary: https://creativecommons.org/licenses/by/4.0/
 The Chess Pass app itself, its code, its notes, its name and its icon are
 proprietary and are not covered by this license. Chess Pass is on Google Play:
 https://play.google.com/store/apps/details?id=com.zanoshky.chesspass
-
-The Lichess open database and the lichess-org chess-openings data set that the
-app draws on are CC0 and are not covered by this license.
